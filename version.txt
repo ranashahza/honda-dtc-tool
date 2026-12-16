@@ -1,3 +1,3 @@
-30
-https://raw.githubusercontent.com/ranashahza/honda-dtc-tool/main/Honda_DTC_Tool_v30.exe
-817bbba6a29716071ad4c36efab8755d
+31
+https://raw.githubusercontent.com/ranashahza/honda-dtc-tool/main/Honda_DTC_Tool_v31.exe
+c53d5f24fc12775292042564472c904f
