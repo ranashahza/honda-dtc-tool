@@ -1,3 +1,3 @@
-33
-https://raw.githubusercontent.com/ranashahza/honda-dtc-tool/main/Honda_Immo_Off_Tool_v33.exe
-2746183aaec30044fd77ba4003fd02e5
+34
+https://raw.githubusercontent.com/ranashahza/honda-dtc-tool/main/HEXON_Tool_v34.exe
+83c738014bf68dd5ec229440514124b1
