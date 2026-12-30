@@ -1,3 +1,8 @@
-35
-https://raw.githubusercontent.com/ranashahza/honda-dtc-tool/main/Honda_Immo_Off_Tool_v35.exe
-177ca62a9ae9e2fc6c4960bd77c6a4f6
+36
+https://raw.githubusercontent.com/ranashahza/honda-dtc-tool/main/Honda_Immo_Off_Tool_v36.exe
+c30f1c4f0d18d5550214c4c17b913a46
+- Honda Immo Off v36
+- New hardware ID: same ID and same key after Windows reinstall
+- Key keeps working if one hardware part changes
+- Old key keeps working, no new key needed
+- Internet connection required
